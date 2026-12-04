@@ -50,3 +50,7 @@ nav {
 header {
     display: grid;
 }
+
+.hero {
+    position: absolute;
+}
